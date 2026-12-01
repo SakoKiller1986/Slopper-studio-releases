@@ -1,20 +1,20 @@
 {
-  "name": "Slopper Studio 1.2",
-  "version": "1.2",
-  "date": "2026-11-14",
-  "notes": "Slopper Studio 1.2 — no longer experimental. Select workflows to delete (Select, Select all, Ctrl/Shift-click). Costs checked against every provider's current prices (Topview 1080p and reference-video rates, GPT Image 2.6, Seedance 1080p, Wan input video) and the real cost is recorded after each run. New images and videos are saved in the same folders as 1.0. It installs as Slopper Studio 1.2 next to 1.1 Experimental and uses the same keys, settings and library — uninstall 1.1 Experimental afterwards.",
+  "name": "Slopper Studio 1.32",
+  "version": "1.32",
+  "date": "2026-12-01",
+  "notes": "Slopper Studio 1.32. Cost estimates now count what each provider charges for inputs: input video seconds (Seedance, Topview, Kling, MiniMax H3 on kie.ai), extra reference images on MiniMax H3 (fal $0.08, kie.ai $0.02 each after the first 5), and videos coming from workflow steps that haven't run yet. New Spending log in Settings: today / month / all time, this month by model, every day with its runs, and Export CSV. New model: MAGI-2 (Sand AI) through SandBase. Generate inputs are now tabs per model (Text / Frames or Keyframes / References / Edit / Extend) and only the showing tab is sent. Updated licence agreement and terms of use: the free licence lasts one year from each release and is renewed by installing the current version. It installs as Slopper Studio 1.3 next to 1.2 with the same keys, settings and library; uninstall 1.2 afterwards.",
   "windows": {
-    "build": "2026.11.14.1200",
-    "file": "downloads/Slopper-Studio-1.2-Setup.exe",
-    "url": "https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.2-Setup.exe",
-    "size": 11731794,
-    "sha256": "3673d281c98b1d4f8eb4daa30dcb0e65410b8735f8ca87ab3c240701091b73de"
+    "build": "2026.11.28.1321",
+    "file": "downloads/Slopper-Studio-1.3-Setup.exe",
+    "url": "https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.3-Setup.exe",
+    "size": 11861246,
+    "sha256": "7cf3c39496486d503e09754f2b5e47e504241b94506604bb3898b18cb65b5038"
   },
   "mac": {
-    "build": "2026.11.14.1200",
-    "file": "downloads/Slopper-Studio-1.2-Mac.dmg",
-    "url": "https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.2-Mac.dmg",
-    "size": 15500173,
-    "sha256": "cbcd85c56fe63fc91c6ed47bdcedf7e43bd82cefe19e025527b5ebed53708d4e"
+    "build": "2026.11.28.1321",
+    "file": "downloads/Slopper-Studio-1.3-Mac.dmg",
+    "url": "https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.3-Mac.dmg",
+    "size": 15657329,
+    "sha256": "dad8baca2a1c10ecd95f49d39f357e64d8d38b8ff88bef03f63aed35835e2a57"
   }
 }

@@ -14,11 +14,11 @@ from a master, mark-up edits, storyboards).
 |---|---|---|
 | **Windows 10 / 11** | **[⬇ Slopper Studio Setup.exe](https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-Setup.exe)** | 1.0 Beta (build 2026.11.08.6) |
 | **macOS — Alpha Preview** (Apple Silicon M1 or newer, macOS 12+) | **[⬇ Slopper-Studio-Mac.dmg](https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-Mac.dmg)** | 1.0 Beta · Mac Alpha Preview (build 2026.11.08.6) |
-| **Windows 10 / 11 — 1.2** | **[⬇ Slopper Studio 1.2 Setup.exe](https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.2-Setup.exe)** | 1.2 (build 2026.11.14.1200) |
-| **macOS — 1.2 Preview** (Apple Silicon, macOS 12+) | **[⬇ Slopper Studio 1.2.dmg](https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.2-Mac.dmg)** | 1.2 · Mac Preview (build 2026.11.14.1200) |
+| **Windows 10 / 11 — 1.3** | **[⬇ Slopper Studio 1.3 Setup.exe](https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.3-Setup.exe)** | 1.32 (build 2026.11.28.1321) |
+| **macOS — 1.3 Preview** (Apple Silicon, macOS 12+) | **[⬇ Slopper Studio 1.3.dmg](https://github.com/SakoKiller1986/Slopper-studio-releases/raw/main/downloads/Slopper-Studio-1.3-Mac.dmg)** | 1.3 · Mac Preview (build 2026.11.28.1321) |
 
-### 1.2 (new)
-A clean-sheet rewrite in Rust — much smaller and faster, with eleven colour themes and API keys kept in your system's keychain. It installs **next to** 1.0 Beta and, on first launch, takes over your keys, settings and library from 1.0 automatically. It has Generate, the library and viewer, Workflows, all the Tools, the Claude / ChatGPT connection and side panel. Coming from 1.1 Experimental? Install 1.2, then uninstall 1.1 Experimental — your keys, settings, workflows and library carry over. Local upscaling is still in 1.0 Beta.
+### 1.3 (new)
+A clean-sheet rewrite in Rust — much smaller and faster, with eleven colour themes and API keys kept in your system's keychain. It installs **next to** 1.0 Beta and, on first launch, takes over your keys, settings and library from 1.0 automatically. It has Generate, the library and viewer, Workflows, all the Tools, the Claude / ChatGPT connection and side panel. Coming from 1.2 or 1.1 Experimental? Install 1.3, then uninstall the old one — your keys, settings, workflows and library carry over. Local upscaling is still in 1.0 Beta. **Licence:** free; each version is valid for one year from its release, and installing the current version renews it (Settings → Updates → Check for updates). See the licence agreement shown by the installer.
 
 ### Windows
 Run the installer and choose where to install. If Windows says "Windows protected your PC", click **More info → Run anyway**.
